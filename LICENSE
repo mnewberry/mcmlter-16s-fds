@@ -1,0 +1,132 @@
+With the exception of source data as noted below, this software is copyright
+(c) Emily Reynebeau and Mitchell Newberry and released under a Creative Commons
+Attribution License (CC BY 4.0). To view a copy of this license, visit
+https://creativecommons.org/licenses/by/4.0/.
+
+The software is provided as-is, without warranty of any kind, including
+merchantability, fitness for any particular use, and noninfringement.  Under no
+circumstances shall the author or contributors be liable for any claim,
+damages, or other liability, arising from, out of or in connection with the
+software or the use or other dealings in the software.
+
+Source data:
+
+mcmlter-lake-fluoroprobe-20251214.csv was obtained from   
+https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-mcm.92.1
+(https://doi.org/10.6073/pasta/19d2d4d306e97782a43951be78822aa2) and is
+redistributed here under a CC BY 4.0 license. License on
+https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-mcm.92.1
+
+Provenance metadata:
+Title: Spectral algal concentrations measured with a bbe Moldaenke FluoroProbe in discrete water column samples from lakes in the McMurdo Dry Valleys, Antarctica (2004–2023, ongoing)
+
+Creator	
+Individual Name:	Dr. Rachael M. Morgan-Kiss
+Organization Name:	Miami University
+Email:	morganr2@miamioh.edu
+User Id:	0000-0003-4783-5358
+User Id:	05nbqxr67
+
+Creator	
+Individual Name:	Dr. Cristina D. Takacs-Vesbach
+Organization Name:	University of New Mexico
+Email:	cvesbach@unm.edu
+User Id:	0000-0002-5535-2201
+User Id:	05fs6jp91
+
+Creator	
+Individual Name:	Dr. Peter T. Doran
+Organization Name:	Louisiana State University
+Email:	pdoran@lsu.edu
+User Id:	0000-0002-3774-2847
+User Id:	05ect4e57
+
+Creator	
+Individual Name:	Dr. John C. Priscu
+Organization Name:	Montana State University
+Email:	jpriscu@montana.edu
+User Id:	0000-0001-5807-6364
+User Id:	02w0trx84
+
+Distribution	
+Online Description:	This online link references an EML document that describes data used in the creation of this derivative data package.
+URL:	https://pasta.lternet.edu/package/metadata/eml/knb-lter-mcm/92/1
+
+Contact	
+Organization Name:	McMurdo Dry Valleys LTER
+Position Name:	Information Manager
+Address:	University of New Mexico
+Department of Biology
+Albuquerque
+NM
+87131
+USA
+Email:	im@mcmlter.org
+Online URL:	https://mcmlter.org/
+User Id:	04r3s7465
+
+
+mcmlter-lake-ctd-20250218.csv was obtained from 
+https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-mcm.88.19
+(https://doi.org/10.6073/pasta/92d06937855a37329bec519c7dd3cbd5) and is
+redistributed here under a CC BY 4.0 license. License on
+https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-mcm.88.19
+
+Provenance metadata:
+Title: Conductivity, temperature, and depth (CTD) vertical profiles collected from lakes in the McMurdo Dry Valleys, Antarctica (1993-2025, ongoing)
+
+Creator
+Individual Name:	Cristina Takacs-Vesbach
+Email:	cvesbach@unm.edu
+Online URL:	http://www.vesbachlab.org
+User Id:	https://orcid.org/0000-0002-5535-2201
+
+Creator
+Individual Name:	John Priscu
+Email:	jpriscu@montana.edu
+User Id:	https://orcid.org/0000-0001-5807-6364
+
+Distribution
+Online Description:	This online link references an EML document that describes data used in the creation of this derivative data package.
+URL:	https://pasta.lternet.edu/package/metadata/eml/knb-lter-mcm/88/19
+
+Contact
+Individual Name:	McMurdo Dry Valleys LTER Information Manager
+Email:	im@mcmlter.org
+
+
+mcmlter-lake-levels-20250421.csv was obtained from
+https://portal.edirepository.org/nis/mapbrowse?scope=knb-lter-mcm&identifier=68
+(https://doi.org/10.6073/pasta/649e1e54f663e8077f6ca96352e703ba) and is
+redistributed here under a CC BY 4.0 license. License on
+https://portal.edirepository.org/nis/mapbrowse?scope=knb-lter-mcm&identifier=68
+
+Provenance metadata:
+Title: Lake level surveys in the McMurdo Dry Valleys, Antarctica (1968-2025, ongoing)
+
+Creator:
+Individual Name:	Dr. Peter T. Doran
+Organization Name:	Louisiana State University
+Email:	pdoran@lsu.edu
+User Id:	0000-0002-3774-2847
+User Id:	05ect4e57
+
+Creator:
+Individual Name:	Dr. Michael N. Gooseff
+Organization Name:	University of Colorado Boulder
+Email:	michael.gooseff@colorado.edu
+User Id:	0000-0003-4322-8315
+User Id:	02ttsq026
+
+Distribution:
+Online Description:	This online link references an EML document that describes data used in the creation of this derivative data package.
+URL:	https://pasta.lternet.edu/package/metadata/eml/knb-lter-mcm/68/14
+
+Contact:
+Organization Name:	McMurdo Dry Valleys LTER
+Position Name:	Information Manager
+Address:	University of New Mexico
+Department of Biology, Albuquerque, NM, 87131 USA
+Email:	im@mcmlter.org
+Online URL:	https://mcmlter.org/
+User Id:	04r3s7465
